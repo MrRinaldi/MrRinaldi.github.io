@@ -379,16 +379,33 @@
                    <!-- Email visible como texto: sirve si el visitante no tiene
                         un programa de correo configurado y quiere copiarlo.
                         ser-select-all: con un clic se selecciona el email entero. -->
-                        <p class="small text-body-secondary mt-3 mb-0">santiagorinaldi22@gmail.com</p>
+                        <p class="small text-body-secondary mt-3 mb-0 user-select-all">santiagorinaldi22@gmail.com</p>
             </div> <!-- cierra .container -->
         </section>
 
     </main>
 
-    <!-- ===== PIE DE PÁGINA ===== -->
-    <footer>
-        <!-- &copy; dibuja el símbolo © -->
-        <p>&copy; 2026 Santiago Rinaldi</p>
+        <!-- ===== PIE DE PÁGINA =====
+         py-4: padding arriba y abajo. border-top: línea fina que lo separa del contenido. -->
+    <footer class="py-4 border-top">
+        <!-- d-flex: pone los elementos en fila.
+             flex-column flex-sm-row: en celular uno debajo del otro;
+             desde 576px, en fila.
+             justify-content-between: uno a cada extremo.
+             align-items-center: centrados verticalmente. gap-2: espacio entre ellos. -->
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <!-- small: texto más chico. mb-0: sin margen abajo (Bootstrap le pone a los <p>).
+                 &copy; dibuja el símbolo ©. -->
+            <p class="small text-body-secondary mb-0">&copy; 2026 Santiago Rinaldi</p>
+
+            <!-- Enlace a #inicio: vuelve al principio de la página.
+                 link-secondary: color gris. text-decoration-none: sin subrayado.
+                 El texto va en un <span> para que el cambio de idioma no borre el ícono. -->
+            <a href="#inicio" class="small link-secondary text-decoration-none">
+                <span data-i18n="footer.arriba">Volver arriba</span>
+                <i class="bi bi-arrow-up ms-1" aria-hidden="true"></i>
+            </a>
+        </div>
     </footer>
 
     <!-- ===== SCRIPTS =====
