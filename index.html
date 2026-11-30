@@ -339,9 +339,40 @@
             </div> <!-- cierra .container -->
         </section>
 
-        <!-- Sección Contacto: email y redes -->
-        <section id="contacto">
-            <h2>Contacto</h2>
+               <!-- ===== SECCIÓN CONTACTO =====
+             bg-body-tertiary: fondo gris, alternando con Proyectos.
+             text-center: todo centrado. -->
+        <section id="contacto" class="py-5 bg-body-tertiary text-center">
+            <div class="container">
+                <h2 class="mb-3" data-i18n="contacto.titulo">Contacto</h2>
+
+                <!-- mx-auto: centra el bloque. style max-width: evita líneas muy largas
+                     (más de ~70 caracteres por línea cuesta leer). -->
+                <p class="mx-auto mb-4" style="max-width: 36rem;" data-i18n="contacto.texto">
+                    ¿Tenés un proyecto o una propuesta? Escribime.
+                    Si querés ver el código de algún proyecto privado, también podés pedírmelo.
+                </p>
+
+                <!-- d-flex flex-wrap: botones en fila, pasan abajo si no entran.
+                     justify-content-center: centrados. gap-2: espacio entre ellos. -->
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <!-- mailto: abre el programa de correo con tu dirección ya cargada.
+                         btn-primary: el botón principal (el contacto más directo). -->
+                    <a href="santiagorinaldi22@gmail.com" class="btn btn-primary">
+                        <i class="bi bi-envelope me-1" aria-hidden="true"></i>Email
+                    </a>
+                    <!-- Redes: btn-outline-secondary, menos destacados que el email.
+                         target + rel: abren en otra pestaña de forma segura. -->
+                    <a href="https://github.com/MrRinaldi" class="btn btn-outline-secondary"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-github me-1" aria-hidden="true"></i>GitHub
+                    </a>
+                    <a href="www.linkedin.com/in/santiago-rinaldi-59689b255" class="btn btn-outline-secondary"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
+                    </a>
+                </div>
+            </div> <!-- cierra .container -->
         </section>
 
     </main>
