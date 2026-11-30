@@ -228,9 +228,115 @@
             </div> <!-- cierra .container -->
         </section>
 
-        <!-- Sección Proyectos: acá irán las tarjetas (cards) -->
-        <section id="proyectos">
-            <h2>Proyectos</h2>
+                <!-- ===== SECCIÓN PROYECTOS =====
+             py-5: padding arriba y abajo. Sin fondo gris: así se alterna con Sobre mí. -->
+        <section id="proyectos" class="py-5">
+            <div class="container">
+                <h2 class="mb-4" data-i18n="proyectos.titulo">Proyectos</h2>
+
+                <!-- row-cols-1: 1 tarjeta por fila en celular.
+                     row-cols-md-2: 2 por fila en tablet. row-cols-lg-3: 3 en escritorio.
+                     g-4: espacio entre tarjetas (máximo g-4 dentro de un container). -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                    <!-- ===== PROYECTO 1: VENTAS (repo público) ===== -->
+                    <div class="col">
+                        <!-- article: cada proyecto es contenido independiente (más semántico).
+                             card: tarjeta de Bootstrap. h-100: todas miden lo mismo de alto. -->
+                        <article class="card h-100">
+                            <!-- card-img-top: imagen arriba de la tarjeta.
+                                 width/height: reservan el espacio (la página no "salta").
+                                 loading="lazy": la carga recién cuando está por verse. -->
+                            <img src="img/proyectos/ventas.webp" class="card-img-top"
+                                 alt="Captura del sistema de ventas" width="600" height="340" loading="lazy">
+                            <div class="card-body">
+                                <!-- h3 con estilo h5: jerarquía correcta (debajo del h2), tamaño chico -->
+                                <h3 class="card-title h5">Proyecto Ventas</h3>
+                                <p class="card-text" data-i18n="proyectos.ventas.desc">
+                                    Sistema de ventas con login, gestión de productos y base de datos.
+                                </p>
+                                <!-- Tecnologías: badges en fila. No se traducen. -->
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">React</span>
+                                    <span class="badge text-bg-secondary">Node.js</span>
+                                    <span class="badge text-bg-secondary">MySQL</span>
+                                    <span class="badge text-bg-secondary">Docker</span>
+                                </div>
+                            </div>
+                            <!-- card-footer: parte de abajo, para el botón.
+                                 bg-transparent border-0: sin fondo ni línea. pb-3: espacio abajo. -->
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <!-- target="_blank": abre en otra pestaña.
+                                     rel="noopener noreferrer": OBLIGATORIO con _blank (seguridad:
+                                     impide que la página nueva controle la tuya). -->
+                                <a href="https://github.com/MrRinaldi/proyectoVentas"
+                                   class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <!-- Texto en un <span> aparte: el cambio de idioma no borra el ícono -->
+                                    <i class="bi bi-github me-1" aria-hidden="true"></i><span data-i18n="proyectos.codigo">Código</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- ===== PROYECTO 2: TALLER MECÁNICO (repo privado) ===== -->
+                    <div class="col">
+                        <article class="card h-100">
+                            <img src="img/proyectos/taller.webp" class="card-img-top"
+                                 alt="Captura de TallerFácil, gestor de talleres mecánicos"
+                                 width="600" height="340" loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title h5">TallerFácil</h3>
+                                <p class="card-text" data-i18n="proyectos.taller.desc">
+                                    Gestión de talleres mecánicos pensada para personas mayores:
+                                    interfaz simple y clara.
+                                </p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">React</span>
+                                    <span class="badge text-bg-secondary">Express</span>
+                                    <span class="badge text-bg-secondary">MySQL</span>
+                                    <span class="badge text-bg-secondary">Docker</span>
+                                </div>
+                            </div>
+                            <!-- Repo privado: etiqueta informativa en vez de enlace.
+                                 Es un <span> (no un botón) porque no hace nada al tocarlo. -->
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <!-- small: texto más chico. text-body-secondary: gris suave.
+                                     bi-lock: ícono de candado. -->
+                                <span class="small text-body-secondary">
+                                    <i class="bi bi-lock me-1" aria-hidden="true"></i><span data-i18n="proyectos.privado">Repositorio privado</span>
+                                </span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- ===== PROYECTO 3: TODO MENÚ (repo privado) ===== -->
+                    <div class="col">
+                        <article class="card h-100">
+                            <img src="img/proyectos/todomenu.webp" class="card-img-top"
+                                 alt="Captura de TodoMenú, menú digital con carrito"
+                                 width="600" height="340" loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title h5">TodoMenú</h3>
+                                <p class="card-text" data-i18n="proyectos.menu.desc">
+                                    Menú digital donde los clientes arman su carrito de compra
+                                    y el local recibe y carga los pedidos.
+                                </p>
+                                <!-- COMPLETAR: reemplazá por las tecnologías reales -->
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">Tecnología 1</span>
+                                    <span class="badge text-bg-secondary">Tecnología 2</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <span class="small text-body-secondary">
+                                    <i class="bi bi-lock me-1" aria-hidden="true"></i><span data-i18n="proyectos.privado">Repositorio privado</span>
+                                </span>
+                            </div>
+                        </article>
+                    </div>
+
+                </div> <!-- cierra .row -->
+            </div> <!-- cierra .container -->
         </section>
 
         <!-- Sección Contacto: email y redes -->
