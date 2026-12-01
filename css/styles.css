@@ -5,3 +5,14 @@
 html {
     scroll-padding-top: 4.5rem;
 }
+/* Imágenes: el alto se calcula solo según el ancho, manteniendo la proporción.
+   Los atributos width/height del HTML siguen sirviendo para reservar el espacio
+   mientras la imagen carga (el navegador usa su proporción). */
+img {
+    height: auto;
+}
+/* Limita el ancho de un párrafo para que se lea cómodo
+   (más de ~70 caracteres por línea cansa la vista). */
+.texto-angosto {
+    max-width: 36rem;
+}
