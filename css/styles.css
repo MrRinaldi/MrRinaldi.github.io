@@ -16,3 +16,12 @@ img {
 .texto-angosto {
     max-width: 36rem;
 }
+/* Sección Inicio (hero): ocupa la primera pantalla completa,
+   menos el alto de la navbar (57px), así no asoma la sección siguiente.
+   vh = alto de la ventana. svh = igual, pero en celular descuenta las barras
+   del navegador (que aparecen y desaparecen al hacer scroll).
+   Se escriben las dos: si un navegador viejo no entiende svh, usa la primera. */
+.hero {
+    min-height: calc(100vh - 57px);
+    min-height: calc(100svh - 57px);
+}
