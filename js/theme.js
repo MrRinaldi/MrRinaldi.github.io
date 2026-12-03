@@ -63,7 +63,19 @@ document.addEventListener('DOMContentLoaded', () => {
     function actualizarBoton(tema) {
         const oscuro = tema === 'dark';
         icono.className = oscuro ? 'bi bi-sun' : 'bi bi-moon-stars';
-        boton.setAttribute('aria-label', oscuro ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+
+        // Clave del texto para lectores de pantalla según el tema.
+        // La guardamos en data-i18n-aria: así main.js la traduce
+        // también cuando se cambia el idioma.
+        const clave = oscuro ? 'tema.aClaro' : 'tema.aOscuro';
+        boton.dataset.i18nAria = clave;
+
+        // Pone el texto en el idioma actual de la página.
+        // typeof ... !== 'undefined': comprueba que i18n.js se cargó.
+        const idioma = document.documentElement.lang;
+        if (typeof TRADUCCIONES !== 'undefined' && TRADUCCIONES[idioma]) {
+            boton.setAttribute('aria-label', TRADUCCIONES[idioma][clave]);
+        }
     }
 
     // Al cargar, el botón tiene que coincidir con el tema aplicado

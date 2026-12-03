@@ -66,7 +66,7 @@
             aria-*: describen el botón para lectores de pantalla. -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
             data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
-            aria-label="Abrir menú">
+            aria-label="Abrir menú" data-i18n-aria="aria.menu">
             <span class="navbar-toggler-icon"></span>
             </button>
             <!-- collapse navbar-collapse: el panel que se esconde en celular.
@@ -97,7 +97,7 @@
           </button>
           <!-- Botón de idioma: muestra el idioma AL QUE vas a cambiar -->
           <button id="btn-idioma" type="button" class="btn btn-outline-secondary btn-sm"
-                  aria-label="Cambiar idioma a inglés">EN</button>
+                 aria-label="Cambiar idioma a inglés" data-i18n="idioma.boton" data-i18n-aria="idioma.aria">EN</button>
         </li>
         </ul>
         </div>  <!-- cierra #menu -->
@@ -202,8 +202,8 @@
                         <!-- list-unstyled: lista sin viñetas -->
                         <ul class="list-unstyled">
                             <!-- bi-mortarboard: ícono de birrete. me-2: margen a la derecha -->
-                            <li data-i18n="sobreMi.estudio1">
-                                <i class="bi bi-mortarboard me-2" aria-hidden="true"></i>Nombre de la carrera o curso, institución (año)
+                            <li>
+                                <i class="bi bi-mortarboard me-2" aria-hidden="true"></i><span data-i18n="sobreMi.estudio1">Nombre de la carrera o curso, institución (año)</span>
                             </li>
                         </ul>
                     </div>
