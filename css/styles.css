@@ -25,3 +25,17 @@ img {
     min-height: calc(100vh - 57px);
     min-height: calc(100svh - 57px);
 }
+/* Contraste de botones (accesibilidad: mínimo 4.5:1 entre texto y fondo).
+   Bootstrap permite cambiar el color de un botón con su variable --bs-btn-color.
+   --bs-body-color: el color del texto normal (oscuro en modo claro,
+   claro en modo oscuro), así se lee bien en los dos temas. */
+.btn-outline-secondary {
+    --bs-btn-color: var(--bs-body-color);
+}
+
+/* El azul de Bootstrap es muy oscuro sobre fondo oscuro.
+   --bs-primary-text-emphasis es un azul más claro pensado para modo oscuro.
+   [data-bs-theme="dark"]: la regla aplica SOLO cuando el tema es oscuro. */
+[data-bs-theme="dark"] .btn-outline-primary {
+    --bs-btn-color: var(--bs-primary-text-emphasis);
+}

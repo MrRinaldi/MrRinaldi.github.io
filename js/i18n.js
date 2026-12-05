@@ -25,7 +25,7 @@ const TRADUCCIONES = {
         'tema.aOscuro': 'Switch to dark mode',
         'tema.aClaro': 'Switch to light mode',
         'idioma.boton': 'ES',
-        'idioma.aria': 'Switch language to Spanish',
+        'idioma.aria': 'ES: switch language to Spanish',
 
         'inicio.rol': 'Web developer',
         'inicio.frase': 'I build simple, fast and accessible websites.',
