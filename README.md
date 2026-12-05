@@ -21,6 +21,7 @@ Puntaje de Lighthouse (escritorio): 100 en Rendimiento, Accesibilidad, Buenas pr
 - JavaScript (sin frameworks)
 - [Bootstrap 5.3](https://getbootstrap.com/) y [Bootstrap Icons](https://icons.getbootstrap.com/)
 - Git y GitHub Pages
+- Desarrollado con apoyo de asistentes de IA para planificación, revisión de código y pruebas
 
 ## Estructura
 
