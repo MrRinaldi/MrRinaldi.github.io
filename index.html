@@ -31,6 +31,13 @@
           integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ"
           crossorigin="anonymous">
 
+    <!-- Favicon: ícono de la pestaña del navegador.
+     sizes="any": sirve para cualquier tamaño. -->
+    <link rel="icon" href="favicon_io/favicon.ico" sizes="any">
+
+    <!-- Ícono que usa iPhone si alguien guarda el sitio en la pantalla de inicio -->
+    <link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png">
+
     <!-- Tus estilos propios. Van DESPUÉS de Bootstrap para poder sobrescribirlo -->
     <link rel="stylesheet" href="css/styles.css">
     <!-- Script del tema (modo oscuro/claro).
@@ -377,7 +384,6 @@
                        target="_blank" rel="noopener noreferrer">
                         <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
                     </a>
-                     
                 </div>
                    <!-- Email visible como texto: sirve si el visitante no tiene
                         un programa de correo configurado y quiere copiarlo.
@@ -402,7 +408,7 @@
             <p class="small text-body-secondary mb-0">&copy; 2026 Santiago Rinaldi</p>
 
             <!-- Enlace a #inicio: vuelve al principio de la página.
-                 link-secondary: color gris. text-decoration-none: sin subrayado.
+                 text-body-secondary: gris que se adapta al modo oscuro.
                  El texto va en un <span> para que el cambio de idioma no borre el ícono. -->
                 <a href="#inicio" class="small text-body-secondary text-decoration-none">
                 <span data-i18n="footer.arriba">Volver arriba</span>
