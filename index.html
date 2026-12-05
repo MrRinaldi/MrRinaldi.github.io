@@ -175,28 +175,25 @@
             </div> <!-- cierra .container -->
         </section>
 
-              <!-- ===== SECCIÓN SOBRE MÍ =====
-               py-5: padding arriba y abajo.
-               bg-body-tertiary: fondo gris suave (cambia solo en modo oscuro).
-               Alternar fondos entre secciones ayuda a distinguirlas. -->
+        <!-- ===== SECCIÓN SOBRE MÍ =====
+             py-5: padding arriba y abajo.
+             bg-body-tertiary: fondo gris suave (cambia solo en modo oscuro). -->
         <section id="sobre-mi" class="py-5 bg-body-tertiary">
             <div class="container">
 
                 <!-- h2: título de la sección. mb-4: margen abajo. -->
                 <h2 class="mb-4" data-i18n="sobreMi.titulo">Sobre mí</h2>
 
-                <!-- g-4: espacio de 24px entre columnas.
-                    No usar g-5 acá: es más ancho que el margen del container
-                    y genera scroll horizontal en celular. -->
-                    <div class="row g-4">
+                <!-- g-4: espacio de 24px entre columnas (no usar g-5: scroll horizontal en celular) -->
+                <div class="row g-4">
 
-                    <!-- ===== COLUMNA IZQUIERDA: presentación y estudios =====
-                         col-lg-8: desde pantallas grandes ocupa 8 de 12 columnas.
-                         En celular y tablet ocupa todo el ancho. -->
+                    <!-- ===== COLUMNA IZQUIERDA: presentación, experiencia y estudios =====
+                         col-lg-8: desde pantallas grandes ocupa 8 de 12 columnas. -->
                     <div class="col-lg-8">
-                        <!-- Presentación: 2 o 3 oraciones sobre vos -->
+
+                        <!-- Presentación -->
                         <p data-i18n="sobreMi.texto1">
-                            Soy Santiago, desarrollador IT Junior Avanzado de Argentina, enfocado en crear sitios web modernos, 
+                            Soy Santiago, desarrollador IT Junior Avanzado de Argentina, enfocado en crear sitios web modernos,
                             rápidos e intuitivos, priorizando la claridad, el rendimiento y la experiencia del usuario.
                         </p>
                         <p data-i18n="sobreMi.texto2">
@@ -206,14 +203,49 @@
                             revisar código y aprender más rápido, siempre validando cada resultado.
                         </p>
 
-                        <!-- h3: subtítulo dentro de la sección (debajo del h2).
-                             h5: lo muestra más chico sin cambiar su jerarquía. -->
-                        <h3 class="h5 mt-4" data-i18n="sobreMi.estudiosTitulo">Estudios</h3>
+                        <!-- ===== EXPERIENCIA =====
+                             h3 con estilo h5: subtítulo dentro de la sección.
+                             mt-4: margen arriba para separarlo de los párrafos. -->
+                        <h3 class="h5 mt-4" data-i18n="sobreMi.experienciaTitulo">Experiencia</h3>
                         <!-- list-unstyled: lista sin viñetas -->
                         <ul class="list-unstyled">
-                            <!-- bi-mortarboard: ícono de birrete. me-2: margen a la derecha -->
+                            <!-- Un <li> por trabajo. mb-3: espacio entre trabajos. -->
+                            <li class="mb-3">
+                                <!-- fw-semibold: semi-negrita para el puesto -->
+                                <div class="fw-semibold" data-i18n="exp.ey.puesto">Especialista de asistencia de TI</div>
+                                <!-- small text-body-secondary: empresa y fechas, más chico y en gris.
+                                     La empresa no se traduce; las fechas sí (van en su propio <span>). -->
+                                <div class="small text-body-secondary">
+                                    EY Technology Solutions · <span data-i18n="exp.ey.fecha">ago. 2024 – actualidad</span>
+                                </div>
+                                <!-- mb-0: sin margen abajo (el espacio lo da el mb-3 del <li>) -->
+                                <p class="mb-0" data-i18n="exp.ey.desc">
+                                    Gestión de incidencias del sistema de gestión de almacenes Manhattan SCALE en el turno tarde-noche:
+                                    análisis del ticket, diagnóstico, causa raíz, solución y documentación, además de medidas
+                                    preventivas para evitar que los problemas se repitan.
+                                </p>
+                            </li>
                             <li>
-                                <i class="bi bi-mortarboard me-2" aria-hidden="true"></i><span data-i18n="sobreMi.estudio1">Nombre de la carrera o curso, institución (año)</span>
+                                <div class="fw-semibold" data-i18n="exp.microhard.puesto">Técnico de reparación de equipos informáticos</div>
+                                <div class="small text-body-secondary">
+                                    MicroHard Informática · <span data-i18n="exp.microhard.fecha">mar. 2022 – ago. 2024</span>
+                                </div>
+                                <p class="mb-0" data-i18n="exp.microhard.desc">
+                                    Reparación y mantenimiento de equipos informáticos.
+                                </p>
+                            </li>
+                        </ul>
+
+                        <!-- ===== ESTUDIOS ===== -->
+                        <h3 class="h5 mt-4" data-i18n="sobreMi.estudiosTitulo">Estudios</h3>
+                        <ul class="list-unstyled">
+                            <!-- bi-mortarboard: ícono de birrete. El texto va en un <span>
+                                 para que el cambio de idioma no borre el ícono. -->
+                            <li class="mb-2">
+                                <i class="bi bi-mortarboard me-2" aria-hidden="true"></i><span data-i18n="sobreMi.estudio1">Técnico Superior en Análisis de Sistemas — INTECH 132 (2020–2022)</span>
+                            </li>
+                            <li>
+                                <i class="bi bi-mortarboard me-2" aria-hidden="true"></i><span data-i18n="sobreMi.estudio2">Técnico en Informática — Escuela de Educación Secundaria Técnica N.º 1</span>
                             </li>
                         </ul>
                     </div>
@@ -222,18 +254,24 @@
                          col-lg-4: ocupa las 4 columnas restantes. -->
                     <div class="col-lg-4">
                         <h3 class="h5" data-i18n="sobreMi.habilidadesTitulo">Habilidades</h3>
-                        <!-- d-flex flex-wrap gap-2: pone las etiquetas en fila,
-                             pasa a la línea siguiente si no entran, con espacio entre ellas.
-                             Sin data-i18n: los nombres de tecnologías no se traducen. -->
+                        <!-- d-flex flex-wrap gap-2: etiquetas en fila, pasan abajo si no entran -->
                         <div class="d-flex flex-wrap gap-2">
-                            <!-- badge: etiqueta chica de Bootstrap.
-                                 text-bg-secondary: fondo gris con texto legible (también en modo oscuro). -->
+                            <!-- Tecnologías: iguales en todos los idiomas (sin data-i18n) -->
                             <span class="badge text-bg-secondary">HTML5</span>
                             <span class="badge text-bg-secondary">CSS3</span>
                             <span class="badge text-bg-secondary">JavaScript</span>
+                            <span class="badge text-bg-secondary">PHP</span>
+                            <span class="badge text-bg-secondary">Python</span>
+                            <span class="badge text-bg-secondary">MySQL</span>
+                            <span class="badge text-bg-secondary">React</span>
                             <span class="badge text-bg-secondary">Bootstrap</span>
                             <span class="badge text-bg-secondary">Git</span>
                             <span class="badge text-bg-secondary">GitHub</span>
+                            <span class="badge text-bg-secondary">Manhattan SCALE</span>
+                            <!-- Aptitudes: se traducen (llevan data-i18n) -->
+                            <span class="badge text-bg-secondary" data-i18n="habilidad.redes">Gestión de redes</span>
+                            <span class="badge text-bg-secondary" data-i18n="habilidad.soporte">Soporte técnico y remoto</span>
+                            <span class="badge text-bg-secondary" data-i18n="habilidad.reparacion">Reparación de equipos</span>
                             <span class="badge text-bg-secondary" data-i18n="habilidad.ia">Desarrollo asistido por IA</span>
                         </div>
                     </div>

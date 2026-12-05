@@ -39,3 +39,20 @@ img {
 [data-bs-theme="dark"] .btn-outline-primary {
     --bs-btn-color: var(--bs-primary-text-emphasis);
 }
+/* Texto más grande en pantallas de computadora (desde 992px de ancho).
+   @media: las reglas de adentro aplican SOLO cuando se cumple la condición. */
+@media (min-width: 992px) {
+    /* --bs-body-font-size: variable de Bootstrap con el tamaño base del texto.
+       1.125rem = 18px (el normal es 16px). Lo que Bootstrap mide en "em"
+       (badges, textos small) crece en la misma proporción. */
+    :root {
+        --bs-body-font-size: 1.125rem;
+    }
+
+    /* Con letra más grande la navbar pasa de 57px a 60px:
+       ajustamos el alto de Inicio para que siga ocupando la pantalla justa. */
+    .hero {
+        min-height: calc(100vh - 60px);
+        min-height: calc(100svh - 60px);
+    }
+}
